@@ -1,0 +1,15 @@
+understand the data set 
+identify the problem 
+plan next steps
+
+
+problem :- no. of row and column
+what type of data 
+missing data
+
+info()
+
+slect specific columnfilter rows  
+column = df["column name"]
+subset = df["column name", "column2 name"]
+combine multiple condition
